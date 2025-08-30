@@ -1,8 +1,9 @@
+import exam_functions
+
 #2a
-def is_palindrome(word):
-    word = (input("Enter a word"))
-    word = word.lower()  
-    return word == word[::-1]  
+word=str(input("Enter a word:"))
+word = exam_functions.is_palindrome(word)
+print(word)
 
 #2b
 def fibonacci(n):

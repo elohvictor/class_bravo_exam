@@ -53,3 +53,13 @@ def is_valid_email(email):
         return True
     else:
         return False
+    
+
+
+#2a
+def is_palindrome(word):
+    if word==word[::1]:
+        return True
+    else:
+        return False
+    
