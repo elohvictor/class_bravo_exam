@@ -1,13 +1,13 @@
 #5a
 def footballGame(goalkeepersDiveDirection,shootersKickDirection):
     if goalkeepersDiveDirection == "right" and shootersKickDirection == "left":
-        print("Goal!")
+        return "Goal!"
     if shootersKickDirection == "right" and goalkeepersDiveDirection == "left":
-        print("Goal!")
+        return "Goal!"
     if goalkeepersDiveDirection == "right" and shootersKickDirection == "right":
-        print("Saved!")
+        return "Saved!"
     if shootersKickDirection == "left" and goalkeepersDiveDirection == "left":
-        print("Saved!")
+        return "Saved!"
     
 
 #4a
@@ -63,3 +63,18 @@ def is_palindrome(word):
     else:
         return False
     
+    
+#1a
+def is_valid_email(email):
+    if "@" and "." in email:
+        return True
+    else:
+        return False
+    
+#1b
+def is_password_valid(password):
+    chr = ["!@#$%^&*()-_=+[]{}|;:',.<>?/"]
+    if "!" in password:
+        return True
+    else:
+        return False

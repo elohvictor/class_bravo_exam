@@ -1,9 +1,9 @@
 import exam_functions
 
 #5a
-# goalkeepersDiveDirection = input("Enter goalkeepersDiveDirection:").lower()
-# shootersKickDirection = input("Enter shootersKickDirection:").lower()
-# direction = exam_functions.footballGame(goalkeepersDiveDirection,shootersKickDirection)
+goalkeepersDiveDirection = input("Enter goalkeepersDiveDirection:").lower()
+shootersKickDirection = input("Enter shootersKickDirection:").lower()
+direction = exam_functions.footballGame(goalkeepersDiveDirection,shootersKickDirection)
 
 #5b
 Class_B = {
